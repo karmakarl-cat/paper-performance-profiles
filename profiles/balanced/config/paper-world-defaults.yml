@@ -1,0 +1,3 @@
+# Merge this key under the existing chunks section.
+chunks:
+  max-auto-save-chunks-per-tick: 20

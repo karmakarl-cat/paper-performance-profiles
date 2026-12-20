@@ -1,0 +1,5 @@
+# Merge these keys under the existing chunk-loading-basic section.
+chunk-loading-basic:
+  player-max-chunk-generate-rate: 8.0
+  player-max-chunk-load-rate: 55.0
+  player-max-chunk-send-rate: 40.0
